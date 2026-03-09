@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class first {
+public class KadanAlgorithum {
       // here we have to used the Kadans algorithm over here 
              public static void KadanAlgorithm(int numbers[]){  // here's is my function over here
                     int Currvalue = 0;
